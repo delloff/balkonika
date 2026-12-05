@@ -1,0 +1,20 @@
+{% extends 'base.html' %}
+{% block title %}{{ category.name }} — Балконика{% endblock %}
+{% block content %}
+<section class="page">
+<div class="wrap">
+<p class="breadcrumbs"><a href="/">Главная</a> / <a href="/uslugi/">Услуги</a> / {{ category.name }}</p>
+<span class="kick">Услуги</span>
+<h1>{{ category.name }}</h1>
+{% if category.description %}<p class="sub">{{ category.description }}</p>{% endif %}
+{% for s in services %}
+<a class="srow rv" href="/{{ category.slug }}/{{ s.slug }}/">
+<span class="num">{{ forloop.counter|stringformat:"02d" }}</span>
+<span class="txt"><h3>{{ s.title }}</h3><p>{{ s.short }}</p></span>
+<span class="price">{{ s.price_from|default:"уточняйте" }}</span>
+<span class="arr" aria-hidden="true">→</span>
+</a>
+{% endfor %}
+</div>
+</section>
+{% endblock %}

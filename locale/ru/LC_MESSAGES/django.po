@@ -1,0 +1,118 @@
+msgid ""
+msgstr ""
+"Content-Type: text/plain; charset=UTF-8\n"
+"Plural-Forms: nplurals=4; plural=(n%10==1 && n%100!=11 ? 0 : n%10>=2 && n%10<=4 && (n%100<12 || n%100>14) ? 1 : n%10==0 || (n%10>=5 && n%10<=9) || (n%100>=11 && n%100<=14)? 2 : 3);\n"
+
+# чтобы перевод сработал нужно затем ввести:
+# python compile_mo.py
+
+msgid "Filters"
+msgstr "Фильтр"
+
+msgid "Search apps and models..."
+msgstr "Поиск"
+
+msgid "Type to search"
+msgstr "Начните вводить для поиска"
+
+msgid "Dark mode"
+msgstr "Тёмная тема"
+
+msgid "Light mode"
+msgstr "Светлая тема"
+
+msgid "Toggle theme"
+msgstr "Переключить тему"
+
+msgid "See all"
+msgstr "Показать все"
+
+msgid "My actions"
+msgstr "Мои действия"
+
+msgid "None available"
+msgstr "Недоступно"
+
+msgid "Recent actions"
+msgstr "Последние действия"
+
+msgid "Welcome,"
+msgstr "Добро пожаловать,"
+
+msgid "Documentation"
+msgstr "Документация"
+
+msgid "Log out"
+msgstr "Выйти"
+
+msgid "Change password"
+msgstr "Сменить пароль"
+
+msgid "View on site"
+msgstr "Смотреть на сайте"
+
+msgid "History"
+msgstr "История"
+
+msgid "Save"
+msgstr "Сохранить"
+
+msgid "Save and continue editing"
+msgstr "Сохранить и продолжить редактирование"
+
+msgid "Save and add another"
+msgstr "Сохранить и добавить ещё"
+
+msgid "Save as new"
+msgstr "Сохранить как новый"
+
+msgid "Delete"
+msgstr "Удалить"
+
+msgid "Add"
+msgstr "Добавить"
+
+msgid "Change"
+msgstr "Изменить"
+
+msgid "Actions"
+msgstr "Действия"
+
+msgid "All"
+msgstr "Все"
+
+msgid "Yes"
+msgstr "Да"
+
+msgid "No"
+msgstr "Нет"
+
+msgid "Unknown"
+msgstr "Неизвестно"
+
+msgid "Please correct the errors below."
+msgstr "Пожалуйста, исправьте ошибки ниже."
+
+msgid "Home"
+msgstr "Главная"
+
+msgid "No results found"
+msgstr "Ничего не найдено"
+
+msgid "This page yielded into no results. Create a new item or reset your filters."
+msgstr "Создайте новый запрос или сбросьте фильтр"
+
+msgid "Select action"
+msgstr "Выберите действие"
+
+msgid "Delete selected %(verbose_name_plural)s"
+msgstr "Удалить выбранное"
+
+msgid "Go"
+msgstr "Применить"
+
+msgid "Run the selected action"
+msgstr "Применить"
+
+msgid "Run"
+msgstr "Применить"

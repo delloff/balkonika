@@ -1,0 +1,21 @@
+{% extends 'base.html' %}
+{% block title %}Услуги — Балконика{% endblock %}
+{% block content %}
+<section class="page">
+<div class="wrap">
+<span class="kick">Услуги</span>
+<h1>Что мы делаем <em>под ключ</em></h1>
+<p class="sub">Полный цикл работ: от остекления до финишной отделки. Выберите направление:</p>
+<div class="cat-grid">
+{% for item in categories %}
+<a class="cat-card rv" href="/{{ item.cat.slug }}/">
+<span class="ico">{{ item.cat.icon }}</span>
+<h3>{{ item.cat.name }}</h3>
+<p>{{ item.cat.description }}</p>
+<span class="cnt">{{ item.services.count }} →</span>
+</a>
+{% endfor %}
+</div>
+</div>
+</section>
+{% endblock %}

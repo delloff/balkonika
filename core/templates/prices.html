@@ -1,0 +1,44 @@
+{% extends 'base.html' %}
+{% block title %}Цены на отделку балконов и лоджий в Минске — Балконика{% endblock %}
+{% block content %}
+<section class="page">
+  <div class="wrap">
+    <span class="kick">Цены</span>
+    <h2>Честные <em>цены</em></h2>
+    <p class="sub">Цена фиксируется в договоре и не растёт в процессе. Точную смету составляем после бесплатного замера.</p>
+    <div class="price-len rv">
+      <p class="calc-lbl">Длина по фасаду<span class="len-out" id="priceLenOut">3,0 м</span></p>
+      <input type="range" id="priceLen" min="2" max="7" step="0.1" value="3" aria-label="Длина балкона в метрах">
+    </div>
+
+    <div class="price-grid">
+      <div>
+        <h3 class="grouph">Балкон</h3>
+        <div class="est">
+          <div class="prow head"><span>Вид работ</span><span class="v">Цена</span></div>
+          {% for i in balcon %}
+          <div class="prow"><span>{{ i.name }}{% if i.row_type == 'extra' %} <span class="price-badge">+ доп. опция</span>{% elif i.row_type == 'glazing' %} <span class="price-badge">остекление</span>{% endif %}</span><span class="v dyn" data-base="{{ i.price_base }}" data-perm="{{ i.price_per_m }}">от {{ i.price_base }} BYN</span></div>
+          {% endfor %}
+        </div>
+      </div>
+      <div>
+        <h3 class="grouph">Лоджия</h3>
+        <div class="est">
+          <div class="prow head"><span>Вид работ</span><span class="v">Цена</span></div>
+          {% for i in loggia %}
+          <div class="prow"><span>{{ i.name }}{% if i.row_type == 'extra' %} <span class="price-badge">+ доп. опция</span>{% elif i.row_type == 'glazing' %} <span class="price-badge">остекление</span>{% endif %}</span><span class="v dyn" data-base="{{ i.price_base }}" data-perm="{{ i.price_per_m }}">от {{ i.price_base }} BYN</span></div>
+          {% endfor %}
+        </div>
+      </div>
+    </div>
+
+    <h3 class="grouph">Дополнительные работы</h3>
+    <div class="est">
+      <div class="prow head"><span>Наименование</span><span class="v">Цена за 1 единицу</span></div>
+      {% for i in extras %}
+      <div class="prow"><span>{{ i.name }}</span><span class="v">{{ i.price_unit }} BYN</span></div>
+      {% endfor %}
+    </div>
+  </div>
+</section>
+{% endblock %}

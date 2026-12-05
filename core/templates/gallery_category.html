@@ -1,0 +1,27 @@
+{% extends 'base.html' %}
+{% block title %}{{ category.name }} — фото — Балконика{% endblock %}
+{% block content %}
+<section class="page">
+<div class="wrap">
+<p class="breadcrumbs"><a href="/">Главная</a> / <a href="/gallery/">Фото</a> / {{ category.name }}</p>
+<span class="kick">Галерея</span>
+<h1>{{ category.name }}</h1>
+{% if images %}
+<div class="gal">
+{% for g in images %}
+<figure class="rv">
+<img data-lightbox src="{{ g.image.url }}" alt="{{ g.title }}">
+{% if g.title %}<figcaption>{{ g.title }}</figcaption>{% endif %}
+</figure>
+{% endfor %}
+</div>
+{% else %}
+<div class="cta-strip" style="max-width:780px;margin-top:26px">
+<p>В этой рубрике пока нет фото — скоро здесь появятся наши работы</p>
+<button class="btn" data-modal-open>Заказать обратный звонок</button>
+</div>
+{% endif %}
+</div>
+</section>
+<div class="lightbox" id="lightbox"><img alt=""></div>
+{% endblock %}

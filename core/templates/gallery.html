@@ -1,0 +1,21 @@
+{% extends 'base.html' %}
+{% block title %}Фото — Балконика{% endblock %}
+{% block content %}
+<section class="page">
+<div class="wrap">
+<p class="breadcrumbs"><a href="/">Главная</a> / Фото</p>
+<span class="kick">Галерея</span>
+<h1>Фото <em>наших работ</em></h1>
+<p class="sub">Выберите рубрику — внутри будут фото наших работ. Нажмите на фото, чтобы увеличить.</p>
+<div class="cat-grid">
+{% for c in categories %}
+<a class="cat-card rv" href="/gallery/{{ c.slug }}/">
+<span class="ico">📸</span>
+<h3>{{ c.name }}</h3>
+<span class="cnt">{{ c.photos_count }} фото →</span>
+</a>
+{% endfor %}
+</div>
+</div>
+</section>
+{% endblock %}

@@ -1,0 +1,23 @@
+{% extends 'base.html' %}
+{% load extras %}
+{% block title %}{{ service.title }} — Балконика{% endblock %}
+{% block content %}
+<section class="page">
+<div class="wrap">
+<p class="breadcrumbs">
+<a href="/">Главная</a> /
+<a href="/uslugi/">Услуги</a> /
+{% if service.category != service.title %}<a href="/{{ service.category_slug }}/">{{ service.category }}</a> /{% endif %}
+{{ service.title }}
+</p>
+<span class="kick">Услуга</span>
+<h1>{{ service.title }}</h1>
+{% if service.image %}<img src="{{ service.image.url }}" alt="{{ service.title }}" style="max-width:780px;margin-top:20px;border:2.5px solid var(--ink);border-radius:14px;box-shadow:var(--hs)">{% endif %}
+<div class="article">{{ service.content|smart_content }}</div>
+<div class="cta-strip" style="max-width:780px">
+<p>Хотите узнать стоимость на ваш балкон? {% if service.price_from %}Цена — {{ service.price_from }}.{% endif %}</p>
+<button class="btn" data-modal-open>Заказать обратный звонок</button>
+</div>
+</div>
+</section>
+{% endblock %}

@@ -1,0 +1,37 @@
+
+
+/*====================== ШРИФТ ========================== */
+/* @import url('https://fonts.googleapis.com/css2?family=Yanone+Kaffeesatz:wght@300;400;500;600;700&display=swap');
+body{font-family:'Yanone Kaffeesatz',sans-serif!important} */
+@import url('https://fonts.googleapis.com/css2?family=Tektur:wght@400;500;600;700&display=swap');
+body{font-family:'Tektur',sans-serif!important}
+button,input,select,textarea{font-family:inherit!important}
+
+/* размер текста: */
+table tbody th,table tbody td{font-size:15px!important}
+table thead th{font-size:15px!important}
+body{font-size:15px!important}
+
+
+
+
+/* =========  ТАБЛИЦА ======== */
+/* строки таблицы — одним цветом, без зебры */
+table tbody tr{background-color:#ffffff!important}
+html.dark table tbody tr{background-color:#202120!important}
+/* при наведении — чуть светлее, чтобы строка чувствовалась */
+table tbody tr:hover{background-color:#f1f2f4!important}
+html.dark table tbody tr:hover{background-color:#2a2b2a!important}
+/* шапка таблицы — тем же цветом, что и строки */
+table thead tr,table thead th{background-color:#ffffff!important}
+html.dark table thead tr,html.dark table thead th{background-color:#202120!important}
+ /* плашка Filters */
+div:has(> form#changelist-form){background-color:#ffffff!important}
+html.dark div:has(> form#changelist-form){background-color:#202120!important}
+
+
+/* жёлтые тумблеры "Опубликовано" */
+table input[type="checkbox"]:checked{
+  background-color:#FFC531 !important;
+  border-color:#FFC531 !important;
+}

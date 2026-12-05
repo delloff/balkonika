@@ -1,0 +1,64 @@
+User-agent: *
+Allow: /
+
+# Служебное — закрыто всегда
+Disallow: /admin/
+Disallow: /callback/
+
+# =====================================================
+# КАК ЗАКРЫТЬ СТРАНИЦУ: уберите "#" в начале строки.
+# Сейчас все страницы ОТКРЫТЫ для индексации.
+# =====================================================
+
+# Разделы
+# Disallow: /uslugi/
+# Disallow: /prices/
+# Disallow: /gallery/
+
+# Категории услуг
+# Disallow: /osteklenie-balkonov/
+# Disallow: /kryshi-na-balkon/
+# Disallow: /uteplenie-balkona/
+# Disallow: /otdelka-balkona/
+# Disallow: /shkafy-na-balkon/
+# Disallow: /poly-na-balkon/
+
+# Остекление балконов (подкатегории)
+# Disallow: /osteklenie-balkonov/okna-pvh/
+# Disallow: /osteklenie-balkonov/razdvizhnye-ramy-alyuminij/
+# Disallow: /osteklenie-balkonov/razdvizhnye-ramy-otk/
+# Disallow: /osteklenie-balkonov/francuzskie-ramy/
+# Disallow: /osteklenie-balkonov/vynos-ramy/
+# Disallow: /osteklenie-balkonov/ukreplenie-pod-ramu/
+
+# Отделка балкона (подкатегории)
+# Disallow: /otdelka-balkona/naruzhnaya-obshivka/
+# Disallow: /otdelka-balkona/vnutrennyaya-otdelka/
+# Disallow: /otdelka-balkona/otdelka-pod-pokrasku/
+# Disallow: /otdelka-balkona/otdelka-laminatom/
+# Disallow: /otdelka-balkona/otdelka-vagonkoj/
+# Disallow: /otdelka-balkona/otdelka-ldsp/
+# Disallow: /otdelka-balkona/otdelka-blok-haus/
+# Disallow: /otdelka-balkona/otdelka-derevom/
+# Disallow: /otdelka-balkona/otdelka-probkoj/
+# Disallow: /otdelka-balkona/otdelka-bambukom/
+# Disallow: /otdelka-balkona/dekorativnyj-kamen/
+# Disallow: /otdelka-balkona/dekorativnyj-kirpich/
+# Disallow: /otdelka-balkona/dekorativnaya-shtukaturka/
+# Disallow: /otdelka-balkona/prisoedinenie-lodzhii/
+
+# Полы (подкатегории)
+# Disallow: /poly-na-balkon/ukladka-pola/
+# Disallow: /poly-na-balkon/uteplenie-pola/
+# Disallow: /poly-na-balkon/pol-laminat/
+# Disallow: /poly-na-balkon/pol-linoleum/
+# Disallow: /poly-na-balkon/elektricheskij-teplyj-pol/
+# Disallow: /poly-na-balkon/derevyannaya-doska/
+
+# Инфо
+# Disallow: /info/
+# Disallow: /garantiya/
+# Disallow: /statii/
+# Disallow: /vakansii/
+
+Sitemap: https://balkonika.by/sitemap.xml
