@@ -6,9 +6,9 @@ django.setup()
 
 from django.contrib.auth.models import User
 
-username = 'superadmin'  # Новое имя, чтобы точно не было конфликтов
+username = 'admin'  # Новое имя, чтобы точно не было конфликтов
 email = 'aal.daniloff@gmail.com'
-password = 'Balkonika#Secure2026!'  # Сложный пароль: буквы, цифры, спецсимволы
+password = '562955vl'  # Сложный пароль: буквы, цифры, спецсимволы
 
 user = User.objects.filter(username=username).first()
 if user:
