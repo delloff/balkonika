@@ -23,12 +23,12 @@
           <li><span class="ck">✓</span>Договор, гарантия 2 года, оплата по этапам</li>
         </ul>
       </div>
-      {% if before_after %}
+      <!-- Слайдер До/После (статические картинки) -->
       <div class="hero-visual rv" style="--d:.15s">
         <div class="ba-frame">
           <div class="ba" id="ba" aria-label="Сравнение: балкон до и после отделки">
-            <img src="{{ before_after.after.url }}" alt="Балкон после отделки">
-            <div class="ba-before"><img src="{{ before_after.before.url }}" alt="Балкон до отделки"></div>
+            <img src="{% static 'images/demo/after.jpg' %}" alt="Балкон после отделки">
+            <div class="ba-before"><img src="{% static 'images/demo/before.jpg' %}" alt="Балкон до отделки"></div>
             <span class="ba-chip do">До</span>
             <span class="ba-chip after">После</span>
             <div class="ba-handle" id="baHandle" tabindex="0" role="slider" aria-label="Ползунок сравнения" aria-valuemin="0" aria-valuemax="100" aria-valuenow="50">
@@ -38,7 +38,6 @@
           <p class="ba-cap">← Потяните ползунок, чтобы сравнить →</p>
         </div>
       </div>
-      {% endif %}
     </div>
     <div class="stats">
       <div class="stat rv"><b>14 <i>лет</i></b><span>на рынке Минска</span></div>
