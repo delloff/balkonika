@@ -6,12 +6,18 @@ django.setup()
 
 from django.contrib.auth.models import User
 
-username = 'admin'
+username = 'superadmin'  # Новое имя, чтобы точно не было конфликтов
 email = 'aal.daniloff@gmail.com'
-password = '562955vl!'  # Замените на свой сложный пароль
+password = 'Balkonika#Secure2026!'  # Сложный пароль: буквы, цифры, спецсимволы
 
-if not User.objects.filter(username=username).exists():
-    User.objects.create_superuser(username, email, password)
-    print(f"✅ Суперпользователь '{username}' успешно создан!")
+user = User.objects.filter(username=username).first()
+if user:
+    user.set_password(password)
+    user.save()
+    print(f"🔄 Пароль для '{username}' обновлён!")
 else:
-    print(f"ℹ️ Пользователь '{username}' уже существует.")
+    User.objects.create_superuser(username, email, password)
+    print(f"✅ Суперпользователь '{username}' создан!")
+
+print(f"Логин: {username}")
+print(f"Пароль: {password}")
